@@ -1,15 +1,15 @@
 # Awesome RealTimeVFX
 
-Welcome to **Awesome RealTimeVFX** by **Ashif Ali (CGHOW)** — a curated hub for Unreal Engine Niagara VFX tutorials, shader breakdowns, HLSL notes, and real-time VFX learning resources.
+Welcome to **Awesome RealTimeVFX** by **Ashif Ali (CGHOW)** — a curated hub of Unreal Engine Niagara VFX, shaders, materials, and step-by-step breakdowns.
 
-If you find this collection helpful, please **Star** the repository and share it with fellow VFX artists!
+---
 
 ## Categories
-- [Fire & Smoke](#fire--smoke)
-- [Magic & Spells](#magic--spells)
-- [Weather & Nature](#weather--nature)
-- [Shaders & Materials](#shaders--materials)
-- [Beginner Guides & Beams](#beginner-guides--beams)
+- [Fire & Smoke](categories/fire-and-smoke.md)
+- [Magic & Spells](categories/magic-and-spells.md)
+- [Weather & Nature](categories/weather-and-nature.md)
+- [Shaders & Materials](categories/shaders-and-materials.md)
+- [Beginner Guides & Beams](categories/beginner-guides-and-beams.md)
 
 ---
 
@@ -18,7 +18,7 @@ If you find this collection helpful, please **Star** the repository and share it
 
 ## Magic & Spells
 - **Summon FX** — Magical ground ring, outer aura, and dynamic particles in UE5 Niagara. ([Issue #4](https://github.com/cghow/RealTimeVFX/issues/4))
-- **Curse FX (Fluid) — Members Only** — Fluid-style Curse FX breakdown in UE5 Niagara. ([Issue #3](https://github.com/cghow/RealTimeVFX/issues/3))
+- **Curse FX (Fluid) - Members Only** — Fluid-style Curse FX breakdown in UE5 Niagara. ([Issue #3](https://github.com/cghow/RealTimeVFX/issues/3))
 
 ## Weather & Nature
 - **Wind Swirl VFX (Beginner)** — Green wind swirl tornado VFX with glowing spirals, bright particles, and falling leaves in UE5 Niagara. ([Issue #5](https://github.com/cghow/RealTimeVFX/issues/5))
@@ -36,4 +36,4 @@ If you find this collection helpful, please **Star** the repository and share it
 - **Platforms:** Fab (CGHOW), Gumroad (cghow), Patreon (Ashif)
 - **Socials:** ArtStation (ashif), X (@cghow_), LinkedIn (in/ashiffx)
 
-*Curated by Ashif Ali — Sr. RealTimeVFX Artist (Ex-Lead RealTimeVFX Artist, Mortal Kombat 1)*
+*Curated by Ashif Ali - Sr. RealTimeVFX Artist (Ex-Lead RealTimeVFX Artist, Mortal Kombat 1)*
